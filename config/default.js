@@ -65,13 +65,11 @@ module.exports = {
       "https://stats.g.doubleclick.net/",
       "https://api.coinmarketcap.com/v1/ticker/iotex/",
       "https://member.iotex.io/api-gateway/",
-      "https://web-bp-testnet.herokuapp.com/api-gateway/",
       "https://api.github.com/",
       "https://iotexscan.io/",
       "https://testnet.iotexscan.io/",
       process.env.ANALYTICS_API_GATEWAY_URL ||
         "https://analytics.iotexscan.io/",
-      "https://iotex-analytics-testnet.herokuapp.com/",
       "wss://local.get-scatter.com:64102/",
       process.env.API_GATEWAY_URL || "http://localhost:4004/api-gateway/",
       "https://api.mainnet.iotex.one",
@@ -100,11 +98,11 @@ module.exports = {
   },
   webBpApiGatewayUrl:
     process.env.CURRENT_CHAIN_NAME == "testnet"
-      ? "https://web-bp-testnet.herokuapp.com/api-gateway/"
+      ? ""
       : "https://member.iotex.io/api-gateway/",
   analyticsApiGatewayUrl:
     process.env.CURRENT_CHAIN_NAME == "testnet"
-      ? "https://iotex-analytics-testnet.herokuapp.com/query"
+      ? ""
       : process.env.ANALYTICS_API_GATEWAY_URL ||
         "https://analytics.iotexscan.io/query",
   multiChain: {
